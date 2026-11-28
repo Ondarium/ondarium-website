@@ -102,7 +102,7 @@
         <h2>Key features</h2>
       </div>
       <div class="feature-grid">
-        <article class="feature wide">
+        <article class="feature">
           <h3>Tracks, pads and samples</h3>
           <p class="sub">Work with Blackbox 2 projects the way the hardware does: four tracks, sixteen pads per track.</p>
           <ul>
@@ -113,9 +113,18 @@
             <li>Level, pan, pitch, velocity, filter, resonance, overdrive, delay and reverb sends, an envelope, and every playback mode: Trigger, Gate, Toggle, loops, poly modes and exclusive groups.</li>
             <li>Play the pads from the on-screen keyboard or from MIDI.</li>
             <li>Pack a project to copy every sample it uses into the project folder, so it can move to another card.</li>
-            <li>Multisample tracks: drop a folder of WAV files to create the zones automatically, reading root notes from WAV metadata when available.</li>
+          </ul>
+        <div class="shots"><div class="frame frame-sm"><img src="/images/blackbox2-tracks.png" alt="Blackbox 2 Project Studio track bar, pads, keyboard and waveform" width="848" height="452" loading="lazy"></div></div>
+        </article>
+        <article class="feature">
+          <h3>Multisample zones</h3>
+          <p class="sub">Build playable instruments visually.</p>
+          <ul>
+            <li>Drop a folder of WAV files onto a Multisample track to create the zones automatically.</li>
+            <li>Read root notes from WAV metadata when available.</li>
             <li>Edit key ranges and velocity ranges by dragging the edges of a zone, or type Root, Key Low, Key High, Vel Low and Vel High.</li>
           </ul>
+          <div class="shots"><div class="frame frame-sm"><img src="/images/bento2-zones.png" alt="Blackbox 2 Project Studio zone map for a multisample track" width="872" height="394" loading="lazy"></div></div>
         </article>
         <article class="feature wide">
           <h3>Sequencer and scenes</h3>
@@ -129,21 +138,19 @@
           </ul>
           <div class="shots"><div class="frame frame-sm"><img src="/images/blackbox2-sequencer.png" alt="Blackbox 2 Project Studio sequencer with scenes and piano roll" width="1398" height="363" loading="lazy"></div></div>
         </article>
-        <article class="feature wide">
+        <article class="feature">
           <h3>Compose</h3>
           <p class="sub">Find chords and rhythms, then shape the notes you wrote, without leaving the plugin.</p>
-          <ul class="cols-2">
-              <li><strong>Harmony</strong>: pick a scale, then lock new notes to it in the piano roll, or force existing notes onto the scale. The Chorder turns one note into a chord, with chord type, inversion, voicing (Close, Open, Drop 2) and octave. Save chords into a progression, rearrange them, and drag the whole progression out as MIDI.</li>
-              <li><strong>Euclid</strong>: set the note, steps, pulses and rotation of each line, and fill a sequence with a Euclidean rhythm.</li>
-              <li><strong>Strum</strong>: staggers the notes of each selected chord in time, like a strummed guitar. Set the spread, its curve and direction, a velocity ramp, and what happens to the ends of the notes.</li>
-              <li><strong>Arp</strong>: replaces each selected chord with an arpeggio. Choose from 13 patterns, 1 to 3 octaves, the rate, the gate, and how long the arpeggio lasts.</li>
-              <li><strong>Groove</strong>: quantizes the selected notes to a grid, with strength and swing.</li>
-              <li><strong>Mutate</strong>: draws a random variation of the selected notes, with pitches in key, small timing and velocity changes, and dropped notes. Apply again for another one.</li>
-            </ul>
-          <p class="sub" style="margin-top:12px">Strum, Arp, Groove and Mutate work on the notes selected in the note editor, in one undo step.</p>
+          <ul>
+            <li>Pick a scale, then lock new notes to it in the piano roll, or force existing notes onto the scale.</li>
+            <li>The Chorder turns one note into a chord, with chord type, inversion, voicing (Close, Open, Drop 2) and octave.</li>
+            <li>Save chords into a progression, rearrange them, and drag the whole progression out as MIDI.</li>
+            <li>Euclidean rhythms: set the note, steps, pulses and rotation of each line, and fill a sequence.</li>
+            <li>Strum, Arp, Groove and Mutate work on the notes you select: stagger a chord like a strummed guitar, turn it into an arpeggio (13 patterns), quantize with swing, or draw a random variation.</li>
+          </ul>
           <div class="shots"><div class="frame frame-sm" style="max-width:527px"><img src="/images/blackbox2-strum.png" alt="Blackbox 2 Project Studio Compose tab with the Strum page" width="527" height="373" loading="lazy"></div></div>
         </article>
-        <article class="feature wide">
+        <article class="feature">
           <h3>Modulation</h3>
           <p class="sub">Move your sounds with an LFO and other sources.</p>
           <ul>
@@ -151,26 +158,6 @@
             <li>Route sources to targets such as Level, Pitch, Pan, Attack, Decay, Release and Filter Cutoff, with up to three sources per target.</li>
           </ul>
           <div class="shots"><div class="frame frame-sm" style="max-width:509px"><img src="/images/blackbox2-modulation.png" alt="Blackbox 2 Project Studio Modulation tab with LFO and targets" width="509" height="454" loading="lazy"></div></div>
-        </article>
-        <article class="feature wide">
-          <h3>Recorder</h3>
-          <p class="sub">Capture your performance as audio.</p>
-          <ul>
-            <li>Record the Main mix with or without FX, or stems: one file per track, plus FX and Main.</li>
-            <li>Start recording with the sequencer, and stop manually or after a fixed number of bars.</li>
-            <li>Drag one stem, or all stems at once, straight into your DAW tracks.</li>
-          </ul>
-          <div class="shots"><div class="frame frame-sm" style="max-width:509px"><img src="/images/blackbox2-recorder.png" alt="Blackbox 2 Project Studio Recorder with recorded stems" width="509" height="403" loading="lazy"></div></div>
-        </article>
-        <article class="feature wide">
-          <h3>Tuner</h3>
-          <p class="sub">Check the pitch of a sample or of your mix.</p>
-          <ul>
-            <li>Finds the key of what you play or of a sample.</li>
-            <li>Live mode listens to Main or to the selected track. Sample mode reads the sample of the selected pad.</li>
-            <li>Shows the note, cents, frequency and clarity, with a spectrum by semitone.</li>
-          </ul>
-        <div class="shots"><div class="frame frame-sm" style="max-width:573px"><img src="/images/bento2-tuner-key.png" alt="Blackbox 2 Project Studio Tuner showing a note and the key detection" width="573" height="445" loading="lazy"></div></div>
         </article>
         <article class="feature wide">
           <h3>Mixer, FX and outputs</h3>
@@ -183,6 +170,26 @@
             <li>The Main level, the mixer and the DJ FX can be automated by your DAW.</li>
           </ul>
           <div class="shots"><div class="frame frame-sm"><img src="/images/blackbox2-mixer.png" alt="Blackbox 2 Project Studio mixer with four track strips, FX returns and Main" width="1398" height="365" loading="lazy"></div></div>
+        </article>
+        <article class="feature">
+          <h3>Recorder</h3>
+          <p class="sub">Capture your performance as audio.</p>
+          <ul>
+            <li>Record the Main mix with or without FX, or stems: one file per track, plus FX and Main.</li>
+            <li>Start recording with the sequencer, and stop manually or after a fixed number of bars.</li>
+            <li>Drag one stem, or all stems at once, straight into your DAW tracks.</li>
+          </ul>
+          <div class="shots"><div class="frame frame-sm" style="max-width:509px"><img src="/images/blackbox2-recorder.png" alt="Blackbox 2 Project Studio Recorder with recorded stems" width="509" height="403" loading="lazy"></div></div>
+        </article>
+        <article class="feature">
+          <h3>Tuner</h3>
+          <p class="sub">Check the pitch of a sample or of your mix.</p>
+          <ul>
+            <li>Finds the key of what you play or of a sample.</li>
+            <li>Live mode listens to Main or to the selected track. Sample mode reads the sample of the selected pad.</li>
+            <li>Shows the note, cents, frequency and clarity, with a spectrum by semitone.</li>
+          </ul>
+        <div class="shots"><div class="frame frame-sm" style="max-width:573px"><img src="/images/bento2-tuner-key.png" alt="Blackbox 2 Project Studio Tuner showing a note and the key detection" width="573" height="445" loading="lazy"></div></div>
         </article>
         <article class="feature wide">
           <h3>Audio Editor</h3>
