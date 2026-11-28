@@ -79,7 +79,7 @@
   <section class="section" style="padding-top:0">
     <div class="container">
       <div class="section-head" style="max-width:860px;margin-bottom:32px">
-        <h2>What's new in 2.0</h2>
+        <h2>What's new</h2>
       </div>
       <article class="feature">
         <ul class="cols-2">
@@ -89,11 +89,12 @@
             <li>Follows your DAW tempo, and plays from MIDI: each track listens to its own channel.</li>
             <li>Sends the Main mix, every track and the FX returns to separate outputs of your DAW.</li>
             <li>Drag sequences, scenes and chords into your DAW as MIDI, and recordings and generated sounds as audio.</li>
-            <li>New Compose tools: scales, chords and Euclidean rhythms.</li>
+            <li>New Compose tools: scales, chords, Euclidean rhythms, and Strum, Arp, Groove and Mutate for the notes you select.</li>
             <li>New Modulation: an LFO and other sources routed to the parameters of each track, audible thanks to the new audio engine.</li>
             <li>Complete support for Granular and Wavetable tracks.</li>
             <li>Support for Bento features introduced in versions 1.5.30 and 1.6: 16 scenes, Loop Groups, sequence automation, DJ FX, Shimmer reverb and project Pack.</li>
-            <li>New Tuner.</li>
+            <li>New Tuner, with key detection.</li>
+            <li>Import of MP3, Ogg Vorbis, FLAC, AIFF and AAC files, converted to WAV for the Bento.</li>
         </ul>
       </article>
     </div>
@@ -112,6 +113,7 @@
             <li>Open projects from your SD card or from any folder, with a file browser built into the plugin.</li>
             <li>Track types: One-shot, Multisample, Slicer, Loop, Granular, Wavetable and Shredder.</li>
             <li>Drag samples and folders onto pads and tracks, and set the start and end markers on the waveform.</li>
+            <li>Drop MP3, Ogg Vorbis, FLAC, AIFF or AAC files too: they are converted to WAV for the Bento.</li>
             <li>Level, pan, pitch, velocity, filter, resonance, overdrive, delay and reverb sends, an envelope, and every playback mode: Trigger, Gate, Toggle, loops, poly modes and exclusive groups.</li>
             <li>Play the pads from the on-screen keyboard or from MIDI.</li>
             <li>Pack a project to copy every sample it uses into the project folder, so it can move to another card.</li>
@@ -142,12 +144,13 @@
         </article>
         <article class="feature">
           <h3>Compose</h3>
-          <p class="sub">Find chords and rhythms without leaving the plugin.</p>
+          <p class="sub">Find chords and rhythms, then shape the notes you wrote, without leaving the plugin.</p>
           <ul>
             <li>Pick a scale, then lock new notes to it in the piano roll, or force existing notes onto the scale.</li>
             <li>The Chorder turns one note into a chord, with chord type, inversion, voicing (Close, Open, Drop 2) and octave.</li>
             <li>Save chords into a progression, rearrange them, and drag the whole progression out as MIDI.</li>
             <li>Euclidean rhythms: set the note, steps, pulses and rotation of each line, and fill a sequence.</li>
+            <li>Strum, Arp, Groove and Mutate work on the notes you select: stagger a chord like a strummed guitar, turn it into an arpeggio (13 patterns), quantize with swing, or draw a random variation.</li>
           </ul>
           <div class="shots"><div class="frame frame-sm"><img src="/images/bento2-chords.png" alt="Bento Project Studio Compose tab with a chord progression" width="654" height="484" loading="lazy"></div></div>
         </article>
@@ -188,6 +191,7 @@
           <h3>Tuner</h3>
           <p class="sub">Check the pitch of a sample or of your mix.</p>
           <ul>
+            <li>Finds the key of what you play or of a sample, among 24 major and minor keys.</li>
             <li>Live mode listens to Main or to the selected track. Sample mode reads the sample of the selected pad.</li>
             <li>Shows the note, cents, frequency and clarity, with a spectrum by semitone.</li>
             <li>Hold, A4 reference and a gate level.</li>
