@@ -788,15 +788,41 @@
       <section class="dl-product" id="bento-plugins">
         <div class="dl-head">
           <h2>Plugins for Bento hardware</h2>
-          <span class="version">Latest · v0.5 · Freeware</span>
+          <span class="version">Latest · v0.6 · Freeware</span>
         </div>
         <div class="dl-grid">
-          <a class="dl-card" href="https://github.com/Ondarium/ondarium-releases/releases/download/bento-plugins-0.1/ondarium-bento-plugins-0.5.zip">
-            <span class="dl-os"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="m3 8 9 5 9-5M12 13v8"/></svg>Fifteen synth plugins</span>
-            <span class="dl-meta">ZIP · v0.5</span>
+          <a class="dl-card" href="https://github.com/Ondarium/ondarium-releases/releases/download/bento-plugins-0.1/ondarium-bento-plugins-0.6.zip">
+            <span class="dl-os"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="m3 8 9 5 9-5M12 13v8"/></svg>Twenty-one plugins</span>
+            <span class="dl-meta">ZIP · v0.6</span>
           </a>
         </div>
         <div class="note"><p>Free synthesizers for the 1010music Bento, as track inserts. Each one is played by the notes of the track it is loaded on, and its output is added to what the track already plays.</p></div>
+        <details class="notes">
+          <summary>Release notes for v0.6</summary>
+          <div class="inner"><p>Needs the Bento firmware 1.7 or later.</p>
+<h6>New features</h6>
+<ul>
+<li><strong>Six new plugins:</strong> Ensemble (analog string machine), Overtone (morphing additive synth), Unison Saw (supersaw), Vector (vector synthesis), West Fold (West Coast wavefolder) and <strong>Euclid Drums</strong>, a MIDI effect that plays a six-line drum pattern by itself, made for Analog Kit (it also drives Chip Kit).</li>
+<li><strong>Hold in the note generator.</strong> Turn it on and the pattern or the arpeggio goes on when you let go of the keys: play a chord, let go and change Steps or Hits by hand. A new note replaces the kept ones; turning Hold off lets them go. It is a button under the controls, in the synths that have a generator and in Chip Kit.</li>
+<li><strong>Generator in tune with your project.</strong> The new <strong>Eu Key</strong> and <strong>Rand Key</strong> choices of Gen play the notes of the project's scale above the note you hold (the key and scale set in the project). They replace Eu Min Pent and Rand Oct.</li>
+<li><strong>Generator in Chip Kit and Ensemble.</strong> They have the generator too, like the other synths. The generator is part of the synth, with no separate Gen plugin.</li>
+<li><strong>Analog Kit has a Machine choice</strong> (808, 909, Hybrid, Hybrid Lo) and a control for every sound: levels, tunes and decays of the kick, snare, hats, toms, clap, rim, clave, cowbell, maracas, cymbal and congas. The sound is the same as before with 808 or 909.</li>
+<li><strong>Aurora Pad</strong> has more waves and more LFO destinations.</li>
+</ul>
+<h6>Improvements</h6>
+<ul>
+<li>Notes start and stop on their exact frame in all the synths: short notes, retriggers, slides and arpeggios are tighter.</li>
+<li>The plugins are smaller, so a whole project fits in the 65,280 bytes of code space the Bento shares between plugins.</li>
+<li>Drive, Snare Tone and Cymbal Tone in Analog Kit are shown in percent.</li>
+</ul>
+<h6>Projects saved with v0.5</h6>
+<p>Plugin ids do not change, so your projects still load, but a few parameters were replaced and a sound can differ:</p>
+<ul>
+<li>Analog Kit: the kit choice (Bank) became Machine.</li>
+<li>Gen: Eu Min Pent became Eu Key, and Rand Oct became Rand Key.</li>
+<li>Aurora Pad: its waveform, mix and LFO destination parameters were renamed and enlarged.</li>
+</ul></div>
+        </details>
         <details class="notes">
           <summary>Release notes for v0.5</summary>
           <div class="inner"><p>Four new free plugins:</p>
